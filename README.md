@@ -2,7 +2,7 @@
 
 This Discord bot fetches price data from an API and updates its nickname in all the servers it's a member of to display the fetched price. The bot checks for price updates and changes its nickname every minute.
 
-## Prerequisites
+## Prerequisites 
 
 To run this bot, you need to have [Node.js](https://nodejs.org/en/) installed.
 
